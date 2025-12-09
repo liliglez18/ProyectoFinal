@@ -1,0 +1,239 @@
+body{
+    background-color: rgb(139, 139, 139);
+    background-image: url(img/fondopapel2.jpg);
+    color: rgb(0, 0, 0);
+    margin: 0;
+}
+
+#contenedor{
+    margin: 0 auto;
+    width: 1000px;   
+}
+
+nav{
+    background-color: rgba(0, 0, 0, 0.667);
+    text-align: center;
+    height: 60px;
+    width: 1000px;
+}
+
+.btnMenu{
+    font-size: 30px;
+    text-align: center;
+    text-decoration: none;
+    color: rgb(226, 226, 226);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 225px;
+}
+
+.btnMenu:hover{
+    color: rgba(255, 223, 39, 0.664);
+}
+
+      
+
+.btnMenu1{
+    font-size: 25px;
+    float: right;
+    text-decoration: none;
+    color: rgb(226, 226, 226);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 225px;
+}
+
+.btnMenu1:hover{
+    color: rgba(255, 176, 29, 0.829);
+}
+     
+
+
+
+
+.btnMenu2{
+    font-size: 25px;
+    float: right;
+    text-decoration: none;
+    color: rgb(226, 226, 226);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 225px;
+}
+
+.btnMenu2:hover{
+    color: rgba(25, 226, 209, 0.84);
+}
+     
+
+
+
+
+
+
+
+
+
+
+.columna-izquierda {
+    float: left;
+    width: 400px;
+}
+
+
+header{
+    background-color: rgba(240, 171, 23, 0.959);
+    text-align: center;
+    height: 50px;
+    width: 400px;
+}
+
+aside{
+    background-color: rgba(240, 153, 23, 0.76);
+    height: 400px; 
+    width: 400px;
+}
+
+section{
+    background-color: rgba(160, 23, 240, 0.836);
+    text-align: center;
+    font-size: 10vh;
+    height: 200px;
+    width: 1000px;
+    overflow: hidden;
+}
+
+
+.columna-central {
+    float: left;
+    width: 200px;
+}
+#header-2{
+    background-color: rgba(84, 223, 42, 0.801);
+    height: 450px;
+    width: 200px;
+}
+
+
+.columna-derecha {
+    float: left;
+    width: 400px;
+}
+
+#header-1{
+    background-color: rgb(19, 209, 184);
+    height: 50px;
+    width: 400px;
+}
+
+#aside-1{
+    background-color: rgba(25, 226, 209, 0.84);
+    color: rgb(252, 252, 252);
+    height: 400px; 
+    width: 400px;
+}
+
+  
+
+
+
+
+.Opciones{
+    font-size: 5vh;
+    height: 400px; 
+    width: 400px;
+}
+
+
+.Jugadores{
+    font-size: 5vh;
+    height: 50px;
+    width: 400px;
+}
+
+
+#vs{
+    height: 450px;
+    width: 200px;
+}
+
+
+
+
+#imagen{
+    
+    height: 400px; 
+    width: 400px;
+    transition: 1s;
+}
+
+
+#imagen:hover{
+    filter: saturate(95%);
+    transform: scale(1.2);
+    transition: 3s;
+}
+
+
+.Resultados{
+    text-align: center;
+    height: 200px;
+    width: 1000px;
+}
+
+
+
+#venganza{
+    height: 200px;
+    width: 200px;
+    float: right;
+    transition: 1s;
+}
+
+
+#venganza:hover{
+    transition: 1s;
+    filter: saturate(95%);
+    transform: scale(1.4);
+    transition: 3s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.boxmenu{
+    width: 225px;
+    float: left;
+}
+
+.boxmenu:hover{
+    background-color: rgba(37, 37, 37, 0.473);
+}
+
+
+.boxmenu1{
+    width: 225px;
+    float: right;
+}
+
+.boxmenu1:hover{
+    background-color: rgba(37, 37, 37, 0.473);
+}
+
+.boxmenu2{
+    width: 225px;
+    float: right;
+}
+
+.boxmenu2:hover{
+    background-color: rgba(37, 37, 37, 0.473);
+}

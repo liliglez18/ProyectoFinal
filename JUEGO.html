@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIEDRA PAPEL O TIJERA</title>
+    <link rel="stylesheet" href="JUEGO.css">
+</head>
+<body>
+
+
+<script>
+   var Jugador1 = "";
+var Jugador2 = "";
+
+var Iniciarsesion = prompt("¿Deseas iniciar sesión como Jugador 1? (si/no)");
+
+var usuarioProfe = "Profe";
+var contrasenaProfe = "2025";
+
+var usuarioLilian = "Lilian";
+var contrasenaLilian = "1865";
+
+
+if (Iniciarsesion == "si" || Iniciarsesion == "Si") {
+
+    var usuarioIngresado1 = prompt("LOGIN JUGADOR 1 - Ingresa tu Usuario: ");
+    var contrasenaIngresada1 = prompt("LOGIN JUGADOR 1 - Ingresa tu Contraseña: ");
+
+
+    if ((usuarioIngresado1 == usuarioProfe && contrasenaIngresada1 == contrasenaProfe) ||
+        (usuarioIngresado1 == usuarioLilian && contrasenaIngresada1 == contrasenaLilian)) {
+        
+        Jugador1 = usuarioIngresado1;
+        alert("¡Inicio de sesión exitoso! Bienvenido, " + Jugador1 + ".");
+
+       
+        var iniciarSesion2 = prompt("¿Deseas iniciar sesión como Jugador 2? (si/no)"); 
+
+        if (iniciarSesion2 == "si" || iniciarSesion2 == "Si") {
+            
+            var usuarioIngresado2 = prompt("LOGIN JUGADOR 2 - Ingresa tu Usuario: ");
+            var contrasenaIngresada2 = prompt("LOGIN JUGADOR 2 - Ingresa tu Contraseña: ");
+
+            if ((usuarioIngresado2 == usuarioProfe && contrasenaIngresada2 == contrasenaProfe) ||
+                (usuarioIngresado2 == usuarioLilian && contrasenaIngresada2 == contrasenaLilian)) {
+                
+                Jugador2 = usuarioIngresado2;
+                alert("¡Inicio de sesión exitoso! Bienvenido, " + Jugador2 + ".");
+
+            } else {
+                
+                alert("Usuario o Contraseña de Jugador 2 incorrectos. Ingrese nuevamente");
+
+                usuarioIngresado2 = prompt("LOGIN JUGADOR 2 (Reintento) - Ingresa tu Usuario: ");
+                contrasenaIngresada2 = prompt("LOGIN JUGADOR 2 (Reintento) - Ingresa tu Contraseña: ");
+
+                if ((usuarioIngresado2 == usuarioProfe && contrasenaIngresada2 == contrasenaProfe) ||
+                    (usuarioIngresado2 == usuarioLilian && contrasenaIngresada2 == contrasenaLilian)) {
+                    
+                    Jugador2 = usuarioIngresado2;
+                    alert("¡Inicio de sesión exitoso en el reintento! Bienvenido, " + Jugador2 + ".");
+                } else {
+                    
+                    alert("Inicio de sesión de Jugador 2 fallido nuevamente. Jugando como Invitado2.");
+                    Jugador2 = prompt("Nombre del Jugador 2 (Invitado): "); 
+                }
+            }
+        } else {
+            
+            Jugador2 = prompt("Nombre del Jugador 2: ");
+        }
+
+
+    } else {
+        
+        alert("Usuario o Contraseña de Jugador 1 incorrectos. Ingresa nuevamente");
+
+
+        usuarioIngresado1 = prompt("LOGIN JUGADOR 1 (Reintento) - Ingresa tu Usuario: ");
+        contrasenaIngresada1 = prompt("LOGIN JUGADOR 1 (Reintento) - Ingresa tu Contraseña: ");
+
+        if ((usuarioIngresado1 == usuarioProfe && contrasenaIngresada1 == contrasenaProfe) ||
+            (usuarioIngresado1 == usuarioLilian && contrasenaIngresada1 == contrasenaLilian)) {
+            
+            Jugador1 = usuarioIngresado1;
+            alert("¡Inicio de sesión exitoso en el reintento! Bienvenido, " + Jugador1 + ".");
+
+            
+            var iniciarSesion2 = prompt("¿Deseas iniciar sesión como Jugador 2? (si/no)"); 
+
+            if (iniciarSesion2 == "si" || iniciarSesion2 == "Si") {
+                
+                var usuarioIngresado2 = prompt("LOGIN JUGADOR 2 - Ingresa tu Usuario: ");
+                var contrasenaIngresada2 = prompt("LOGIN JUGADOR 2 - Ingresa tu Contraseña: ");
+
+
+                if ((usuarioIngresado2 == usuarioProfe && contrasenaIngresada2 == contrasenaProfe) ||
+                    (usuarioIngresado2 == usuarioLilian && contrasenaIngresada2 == contrasenaLilian)) {
+                    
+                    Jugador2 = usuarioIngresado2;
+                    alert("¡Inicio de sesión exitoso! Bienvenido, " + Jugador2 + ".");
+                } else {
+                    
+                    alert("Usuario o Contraseña de Jugador 2 incorrectos. Ingrese nuevamente");
+
+                    usuarioIngresado2 = prompt("LOGIN JUGADOR 2 Reintentar - Ingresa tu Usuario: ");
+                    contrasenaIngresada2 = prompt("LOGIN JUGADOR 2 Reintentar - Ingresa tu Contraseña: ");
+
+                    if ((usuarioIngresado2 == usuarioProfe && contrasenaIngresada2 == contrasenaProfe) ||
+                        (usuarioIngresado2 == usuarioLilian && contrasenaIngresada2 == contrasenaLilian)) {
+                        
+                        Jugador2 = usuarioIngresado2;
+                        alert("¡Inicio de sesión exitoso en el reintento! Bienvenido, " + Jugador2 + ".");
+                    } else {
+                        
+                        alert("Inicio de sesión de Jugador 2 fallido nuevamente. Jugando como Invitado2.");
+                        Jugador2 = prompt("Nombre del Jugador 2 (Invitado): "); 
+                    }
+                }
+            } else {
+                
+                Jugador2 = prompt("Nombre del Jugador 2: ");
+            }
+
+
+        } else {
+            
+            alert("Inicio de sesión de Jugador 1 fallido nuevamente. Jugando como Invitado1.");
+            Jugador1 = prompt("Nombre del Jugador 1 (Invitado): "); 
+
+            
+            Jugador2 = prompt("Nombre del Jugador 2: ");
+        }
+    }
+
+
+}
+
+                else if (Iniciarsesion == "no" || Iniciarsesion === "No") {
+
+                Jugador1 = prompt("Nombre del Jugador 1: ");
+    
+                Jugador2 = prompt("Nombre del Jugador 2: ");
+
+}
+
+var opcionJugador1 = prompt(Jugador1 + ": elige a)piedra, b)papel o c)tijera");
+var opcionJugador2 = prompt(Jugador2 + ": elige a)piedra, b)papel o c)tijera");
+    var resultado = "";
+    var a, b, c, A, B, C;
+
+    
+    var j1Invalido = !(opcionJugador1 == "a" || opcionJugador1 == "A" || opcionJugador1 == "b" || opcionJugador1 == "B" || opcionJugador1 == "c" || opcionJugador1 == "C");
+
+    
+    var j2Invalido = !(opcionJugador2 == "a" || opcionJugador2 == "A" || opcionJugador2 == "b" || opcionJugador2 == "B" || opcionJugador2 == "c" || opcionJugador2 == "C");
+
+    if (j1Invalido || j2Invalido) {
+       
+        resultado = "Error!";
+        
+    } else if(opcionJugador1 == opcionJugador2) {
+        
+        resultado = "¡Empate!";
+    
+    } else if(
+        ((opcionJugador1 == "a" || opcionJugador1 == "A") && (opcionJugador2 == "c" || opcionJugador2 == "C")) ||
+
+        ((opcionJugador1 == "b" || opcionJugador1 == "B") && (opcionJugador2 == "a" || opcionJugador2 == "A" ))||
+
+        ((opcionJugador1 == "c" || opcionJugador1 == "C") && (opcionJugador2 == "b" || opcionJugador2 == "B"))
+    ) {
+        resultado = Jugador1 + " ¡GANADOR!" ;
+
+    }else {
+        resultado = Jugador2 + " ¡GANADOR!" ;
+    }
+   
+</script>
+<div id="contenedor">
+
+<nav>
+        <div class="boxmenu">
+            <a href="index.html" class="btnMenu">LOBBY</a> 
+        </div>
+
+
+        <div class="boxmenu2">
+        <div class="btnMenu2">
+            USUARIO: 
+
+            <script>
+                document.write(usuarioIngresado2);
+            </script></div>
+        </div>
+
+        <div class="boxmenu1">
+        <div class="btnMenu1">
+            USUARIO: 
+
+            <script>
+                document.write(usuarioIngresado1);
+            </script></div>
+        </div>
+    </nav>
+
+
+<div class="columna-izquierda">
+
+    <header>
+        <div class= "Jugadores">
+            <script>
+                document.write(Jugador1);
+            </script>
+        </div> 
+    </header>
+
+    <aside> 
+        <div class="Opciones">
+            <script>
+
+                if(opcionJugador1 == 'a' || opcionJugador1 == 'A') {
+
+                        document.write('<img src="img/piedraj1.png" alt="piedraj1" id="imagen">');
+
+                } else
+
+                    if(opcionJugador1 == 'b' || opcionJugador1 == 'B') {
+
+                        document.write('<img src="img/papelj1.png" alt="papelj1" id="imagen">');
+
+                } else 
+
+                    if(opcionJugador1 == 'c' || opcionJugador1 == 'C') {
+
+                        document.write('<img src="img/tijeraj1.png" alt="tijeraj1" id="imagen">');
+
+                }else{
+                        
+                        resultado = "Error!";
+                        document.write('<img src="img/vuelve.png" alt="vuelve" id="imagen">');
+                }
+
+
+            </script>
+        </div>
+    </aside>
+
+    <section> 
+        <div class="Resultado">
+            <script>
+                document.write(resultado);
+
+            </script>
+            <a href="JUEGO.html">
+                <img src="img/venganza.png" alt="venganza" id="venganza"> 
+                </a>
+        </div>
+    </section>
+
+</div>
+
+
+<div class="columna-central">
+    <header id="header-2">
+        <img src="img/vs.png" alt="vs" id="vs">
+    </header>
+</div>
+
+
+<div class="columna-derecha">
+    <header id="header-1"> 
+        <div class= "Jugadores">
+            <script>
+                document.write(Jugador2);
+            </script>
+        </div> 
+    </header>
+
+    <aside id="aside-1">
+        <div class="Opciones">
+            <script>
+                if(opcionJugador2 === 'a' || opcionJugador2 === 'A') {
+
+                    document.write('<img src="img/piedraj2.png" alt="piedraj2" id="imagen">');
+
+                } else if(opcionJugador2 === 'b' || opcionJugador2 === 'B' ) {
+
+                    document.write('<img src="img/papelj2.png" alt="papelj2" id="imagen">');
+
+                } else if(opcionJugador2 === 'c' || opcionJugador2 === 'C') {
+
+                    document.write('<img src="img/tijeraj2.png" alt="tijeraj2" id="imagen">');
+
+                } else{
+                    
+                    resultado = "Error!";
+                    document.write('<img src="img/vuelve.png" alt="vuelve" id="imagen">');
+                }
+
+            </script>
+        </div>
+    </aside>
+</div>
+
+
+
+
+</div>
+</body>
+</html>
